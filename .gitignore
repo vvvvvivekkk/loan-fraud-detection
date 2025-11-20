@@ -1,0 +1,26 @@
+# Environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# System
+.DS_Store
+
+# Model files
+*.pkl
+*.sav
+
+# Data
+data_raw/
+*.csv
+!.dataset.csv   # keep final merged dataset if small
+
+# HuggingFace / Transformers Cache
+*.bin
+*.safetensors
+cache/
+hf_cache/
